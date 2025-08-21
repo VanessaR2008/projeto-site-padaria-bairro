@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaraia do Bairro - Cadastro</title>
+</head>
+
+<body>
+    <h1>Cadastro</h1>
+    <a href="index.html">Voltar ao Início</a>
+
+    <h2>Formulário de Cadastro</h2>
+    
+    <form>
+        <!-- Dados Pessoais -->
+        <label>Nome completo *</label>
+        <input type="text" name="nome" required>
+
+        <br>
+
+        <label>Email *</label>
+        <input type="email" name="email" required>
+
+        <br>
+
+        <label>Telefone *</label>
+        <input type="tel" name="telefone" required pattern="\(\d{2}\) \d{4,5}-\d{4}" placeholder="(99) 99999-9999">
+    
+        <br>
+
+        <label>Data de nascimento</label>
+        <input type="date" name="nascimento">
+
+        <br>
+
+        <!-- Endereço -->
+        <label>Rua *</label>
+        <input type="text" name="rua" required>
+
+        <br>
+
+        <label>Número *</label>
+        <input type="number" name="numero" required>
+
+        <br>
+
+        <label>Bairro *</label>
+        <input type="text" name="bairro" required>
+
+        <br>
+
+        <label>CEP *</label>
+        <input type="text" name="cep" required pattern="[0-9]{5}-[0-9]{3}" placeholder="00000-000">
+
+        <br>
+
+        <!-- Preferências -->
+        <p>Selecione suas preferências:</p>
+        
+
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="preferencias" value="paes"> 🥖 Pães artesanais</label>
+            <label><input type="checkbox" name="preferencias" value="doces"> 🍰 Doces e bolos</label>
+            <label><input type="checkbox" name="preferencias" value="salgados"> 🥐 Salgados</label>
+            <label><input type="checkbox" name="preferencias" value="diet"> 🥗 Produtos diet/light</label>
+            <label><input type="checkbox" name="preferencias" value="integrais"> 🌾 Produtos integrais</label>
+        </div>
+
+        <br>
+
+        <!-- Termos -->
+        <div class="checkbox-group">
+
+            <label><input type="checkbox" name="promocoes" required> Aceita receber promoções</label>
+            <label><input type="checkbox" name="termos" required>  Aceita os termos de uso</label>
+        </div>
+
+        <br>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaraia do Bairro - Feedback</title>
+</head>
+<body>
+    <h1>Feedbback</h1>
+    <a href="index.html">Voltar ao Início</a>
+
+    <h2>Formulário de Feedback</h2>
+   
+    <form>
+        <label>Nome</label>
+        <input type="text" name="nome">
+
+        <br>
+
+        <label>Email</label>
+        <input type="email" name="email">
+
+        <br>
+
+        <p>Produto/Serviço avaliado *</p>
+
+        <select name="produto" required>
+            <option value="">Selecione...</option>
+            <option>🥖 Pães tradicionais</option>
+            <option>🍰 Doces e bolos</option>
+            <option>🥐 Salgados</option>
+            <option>👥 Atendimento</option>
+            <option>🏠 Ambiente</option>
+            <option>💲 Preços</option>
+        </select>
+
+        <br>
+
+        <p>Avaliação geral </p>
+    
+        <div class="radio-group">
+            <label><input type="radio" name="avaliacao" value="excelente" required> 🌟 Excelente</label>
+            <label><input type="radio" name="avaliacao" value="bom"> 👍 Bom</label>
+            <label><input type="radio" name="avaliacao" value="regular"> 😐 Regular</label>
+            <label><input type="radio" name="avaliacao" value="ruim"> 👎 Ruim</label>
+        </div>
+
+        <br>
+        
+         <!-- Comentários -->
+
+        <p>Comentários</p>
+        <textarea name="comentarios" placeholder="Escreva seu comentário..."></textarea>
+
+        <br>
+
+
+        <div class="checkbox-group">
+            <br>
+            <label><input type="checkbox" name="recomendaria"> Recomendaria para amigos</label>
+            <label><input type="checkbox" name="autoriza"> Autoriza publicação do depoimento</label>
+        </div>
+
+        <br>
+
+        <button type="submit">Enviar feedback</button>
+    </form>
+</body>
+</html>
